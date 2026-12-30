@@ -1,0 +1,7 @@
+# Core SGX-SLAM CPU / Desktop dependencies
+numpy>=1.23,<2.3
+scipy>=1.10
+opencv-python>=4.7
+onnxruntime>=1.15
+scikit-image>=0.20
+matplotlib>=3.7

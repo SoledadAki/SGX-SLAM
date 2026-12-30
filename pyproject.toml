@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sgx-slam"
+version = "1.0.0"
+description = "SGX-SLAM: Semantic-Geometric Coupled Lightweight Learned-Feature Dense RGB-D SLAM for Dynamic and Low-Texture Environments"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "opencv-python>=4.7",
+    "onnxruntime>=1.15",
+    "scikit-image>=0.20",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+cuda = ["torch>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["sgx_slam*"]

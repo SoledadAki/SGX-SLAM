@@ -1,0 +1,31 @@
+{
+  "device": "Jetson Orin NX 16GB (CUDA 11.4, sm_87, 25W)",
+  "resolution": "640x480",
+  "sequence": "TUM fr3/walking_xyz",
+  "wildgs_slam_cuda": {
+    "dinov2_uncer_fp32_ms": 214.04,
+    "dinov2_uncer_fp16_ms": 135.42,
+    "droidnet_enc_ms": 54.41,
+    "gs_80k_iter_ms": 70.86,
+    "gs_map_450it_per_kf_ms": 31886.0,
+    "gs_map_amort_5f_ms": 6377.2,
+    "total_online_lower_bound_ms": 6567.0,
+    "fps_online_upper_bound": 0.15,
+    "peak_gpu_mb": 175.1
+  },
+  "rodyn_slam_cuda": {
+    "gma_optical_flow_ms": 969.2,
+    "nerf_track_20it_1024r_ms": 1274.8,
+    "nerf_map_30it_2048r_per_kf_ms": 3182.7,
+    "nerf_map_amort_5f_ms": 636.5,
+    "total_ms": 2880.5,
+    "fps": 0.35,
+    "peak_gpu_mb": 471.7
+  },
+  "ddn_slam_ngp_core_cuda": {
+    "note": "Public DrLi-Ming/DDN-SLAM repo omits private Thirdparty/instant-ngp-kf & yolov5_tensorrtx; measured real Jetson Orin NX TCNN Instant-NGP (HashGrid L16/2^19 + FullyFusedMLP 2x64, 262k samples/step) mapping cost.",
+    "ngp_262k_step_ms": 125.53,
+    "ngp_10steps_per_frame_ms": 1255.3,
+    "peak_gpu_mb": 385.3
+  }
+}

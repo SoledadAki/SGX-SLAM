@@ -1,0 +1,46 @@
+# SGX-SLAM Default Hyperparameter Configuration (Paper Table 2)
+# Semantic-Geometric Coupled Lightweight Learned-Feature Dense RGB-D SLAM
+
+frontend:
+  feature_type: xfeat          # xfeat | orb
+  xfeat_input_hw: [224, 320]
+  top_k: 600
+  nms_kernel: 5
+  use_subpix: true             # 1D 3-point parabolic peak refinement
+  use_rags: true               # Reliability-Aware Adaptive Grid Sampling
+  grid_rc: [6, 8]              # 6x8 spatial grid cells
+  rags_beta: 0.65              # uniform vs. static-reliability allocation weight
+
+dynamic_field:
+  semantic_mode: depth_band    # depth_band | hard_box | none
+  yolo_conf_threshold: 0.35
+  depth_band_m: 0.45           # foreground depth thickness Delta_z (m)
+  depth_tau_z: 0.08            # Sigmoid transition width tau_z (m)
+  fg_percentile: 20.0          # foreground depth percentile inside inner box
+  use_geo_field: true          # coupled 3D-2D geometric flow + 8-NN diffusion
+  tau_3d: 3.5                  # normalized 3D flow threshold
+  min_disp_m: 0.08             # minimum physical 3D displacement (m)
+  tau_px: 6.0                  # base 2D reprojection threshold (px)
+  diffuse_k: 8                 # 8-NN depth-aware bilateral graph diffusion
+  sigma_xy: 38.0               # spatial bandwidth (px)
+  sigma_z_diff: 0.12           # depth discontinuity cutoff (m)
+
+tracking_and_pgo:
+  use_info_weights: true       # static confidence & quadratic depth variance weighting
+  use_depth_term: true         # coupled 2D reprojection + 1D depth residual
+  huber_delta: 2.5             # Huber robust kernel threshold
+  depth_sigma0: 0.008          # quadratic depth noise baseline (m)
+  depth_kappa: 0.006           # quadratic depth noise coefficient (m^-1)
+  local_map_window: 10         # sliding static local keyframe window
+  use_loop_closure: true       # global descriptor loop detection + SE(3) PGO
+  loop_min_kf_gap: 15
+
+dense_mapping:
+  use_dense_mapping: true
+  tsdf_voxel_size: 0.03        # 0.03 m online (0.018-0.028 m high-res offline viz)
+  tsdf_trunc_factor: 4.0       # truncation distance mu = 4 * voxel_size
+  static_weight_threshold: 0.15
+  free_space_carving: true
+  max_weight: 64.0
+  z_min: 0.20
+  z_max: 4.50

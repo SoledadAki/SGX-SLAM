@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "SGX-SLAM: Semantic-Geometric Coupled Lightweight Learned-Feature Dense RGB-D SLAM for Dynamic and Low-Texture Environments"
+message: "If you use this software or benchmark scripts in your research, please cite it as below."
+type: software
+authors:
+  - alias: "SoledadAki"
+repository-code: "https://github.com/SoledadAki/SGX-SLAM"
+url: "https://github.com/SoledadAki/SGX-SLAM"
+license: MIT
+keywords:
+  - dynamic-slam
+  - rgb-d-slam
+  - visual-slam
+  - learned-features
+  - xfeat
+  - tsdf
+  - cuda
+  - tensorrt
+  - jetson-orin-nx
+  - robotics

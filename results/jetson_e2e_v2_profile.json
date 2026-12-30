@@ -1,0 +1,93 @@
+{
+  "device": "NVIDIA Jetson Orin NX 16GB (8-core ARMv8 Cortex-A78AE + 1024-core Ampere GPU)",
+  "resolution": "640x480",
+  "n_frames": 400,
+  "yolo_cpu_4t_ms": [
+    157.49,
+    158.01
+  ],
+  "yolo_cpu_6t_ms": [
+    116.06,
+    116.6
+  ],
+  "yolo_cuda_gpu": {
+    "model": "yolov8n.pt",
+    "mean_ms": 30.43,
+    "p95_ms": 31.23
+  },
+  "slam_cpu_4t_sparse": {
+    "threads": 4,
+    "use_dense_mapping": false,
+    "n_frames": 400,
+    "img_hw": [
+      480,
+      640
+    ],
+    "kfs": 43,
+    "loops": 14,
+    "tsdf_blocks": 0,
+    "xfeat_dnn_ms": 20.56,
+    "xfeat_post_rags_subpix_ms": 16.58,
+    "xfeat_post_naive_ms": 6.86,
+    "rags_subpix_delta_ms": 9.71,
+    "t_feat_ms": 42.98,
+    "t_dyn_match_pnp_ms": 66.89,
+    "t_track_irls_ms": 5.68,
+    "t_map_amortized_ms": 0.03,
+    "t_map_per_kf_ms": 0.27,
+    "t_loop_pgo_amortized_ms": 1.93,
+    "t_final_pgo_total_ms": 164.18,
+    "slam_total_no_yolo_ms": 118.8,
+    "slam_fps_no_yolo": 8.42
+  },
+  "slam_cpu_4t_dense": {
+    "threads": 4,
+    "use_dense_mapping": true,
+    "n_frames": 400,
+    "img_hw": [
+      480,
+      640
+    ],
+    "kfs": 43,
+    "loops": 14,
+    "tsdf_blocks": 751,
+    "xfeat_dnn_ms": 20.22,
+    "xfeat_post_rags_subpix_ms": 16.5,
+    "xfeat_post_naive_ms": 6.79,
+    "rags_subpix_delta_ms": 9.71,
+    "t_feat_ms": 43.07,
+    "t_dyn_match_pnp_ms": 66.93,
+    "t_track_irls_ms": 5.7,
+    "t_map_amortized_ms": 15.44,
+    "t_map_per_kf_ms": 143.64,
+    "t_loop_pgo_amortized_ms": 1.98,
+    "t_final_pgo_total_ms": 164.95,
+    "slam_total_no_yolo_ms": 134.43,
+    "slam_fps_no_yolo": 7.44
+  },
+  "slam_cpu_6t_dense": {
+    "threads": 6,
+    "use_dense_mapping": true,
+    "n_frames": 400,
+    "img_hw": [
+      480,
+      640
+    ],
+    "kfs": 41,
+    "loops": 14,
+    "tsdf_blocks": 735,
+    "xfeat_dnn_ms": 18.41,
+    "xfeat_post_rags_subpix_ms": 16.71,
+    "xfeat_post_naive_ms": 6.84,
+    "rags_subpix_delta_ms": 9.87,
+    "t_feat_ms": 49.46,
+    "t_dyn_match_pnp_ms": 67.3,
+    "t_track_irls_ms": 5.71,
+    "t_map_amortized_ms": 14.95,
+    "t_map_per_kf_ms": 145.87,
+    "t_loop_pgo_amortized_ms": 1.8,
+    "t_final_pgo_total_ms": 198.6,
+    "slam_total_no_yolo_ms": 140.64,
+    "slam_fps_no_yolo": 7.11
+  }
+}

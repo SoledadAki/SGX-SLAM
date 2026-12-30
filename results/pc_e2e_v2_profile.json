@@ -1,0 +1,53 @@
+{
+  "device": "Desktop PC (Intel Core i5-14600KF 14C/20T CPU, no GPU used for SLAM)",
+  "resolution": "640x480",
+  "n_frames": 400,
+  "yolo_cpu_4t_ms": [
+    31.47,
+    33.84
+  ],
+  "yolo_cpu_8t_ms": [
+    44.98,
+    62.03
+  ],
+  "slam_4t_sparse": {
+    "kfs": 44,
+    "loops": 11,
+    "tsdf_blocks": 0,
+    "xfeat_dnn_ms": 10.94,
+    "xfeat_post_rags_subpix_ms": 6.48,
+    "xfeat_post_naive_ms": 4.73,
+    "rags_subpix_delta_ms": 1.75,
+    "t_feat_ms": 20.49,
+    "t_dyn_match_pnp_ms": 22.05,
+    "t_track_irls_ms": 2.93,
+    "t_map_amortized_ms": 0.01,
+    "t_map_per_kf_ms": 0.12,
+    "t_loop_pgo_amortized_ms": 1.12,
+    "t_final_pgo_total_ms": 84.22,
+    "slam_total_no_yolo_ms": 47.36,
+    "slam_fps_no_yolo": 21.11,
+    "full_e2e_serial_cpu_ms": 78.83,
+    "full_e2e_serial_cpu_fps": 12.69
+  },
+  "slam_4t_dense": {
+    "kfs": 44,
+    "loops": 11,
+    "tsdf_blocks": 765,
+    "xfeat_dnn_ms": 10.76,
+    "xfeat_post_rags_subpix_ms": 6.39,
+    "xfeat_post_naive_ms": 4.61,
+    "rags_subpix_delta_ms": 1.79,
+    "t_feat_ms": 20.42,
+    "t_dyn_match_pnp_ms": 22.0,
+    "t_track_irls_ms": 2.9,
+    "t_map_amortized_ms": 9.74,
+    "t_map_per_kf_ms": 88.56,
+    "t_loop_pgo_amortized_ms": 1.16,
+    "t_final_pgo_total_ms": 93.03,
+    "slam_total_no_yolo_ms": 57.02,
+    "slam_fps_no_yolo": 17.54,
+    "full_e2e_serial_cpu_ms": 88.49,
+    "full_e2e_serial_cpu_fps": 11.3
+  }
+}
